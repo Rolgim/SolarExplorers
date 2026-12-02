@@ -1,0 +1,1062 @@
+{
+ "https://archives.esac.esa.int/psa/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://atmos.nmsu.edu/data_and_services/atmospheres_data/Cassini/inst-iss.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://atmos.nmsu.edu/data_and_services/atmospheres_data/Cassini/inst-radar.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://boris.unibe.ch/96908": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://commons.wikimedia.org/wiki/File:GRAIL_MoonKAM_NASA_mission_01.jpg": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "429a86aa74c1299da6e011a73ed44a2b4884f606be973ff9204a33afd286be1a",
+  "hash_since": "2026-12-02"
+ },
+ "https://commons.wikimedia.org/wiki/File:LEND_Looks_for_Water_at_the_South_Pole.jpg": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "ebe3d53ff9cd809bd44b6d2672e04bcf17171ff2fb96699bbe4710fa2bc4604f",
+  "hash_since": "2026-12-02"
+ },
+ "https://commons.wikimedia.org/wiki/File:Lunar_Thorium_concentrations.jpg": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "a122510300c464bfc4f51a13de06770693bb28a4061da940ba8209b3d48539e1",
+  "hash_since": "2026-12-02"
+ },
+ "https://commons.wikimedia.org/wiki/File:North_polar_dunes_on_Mars_ESA19702704.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://commons.wikimedia.org/wiki/File:ShadowCam-Shackleton-Crater-768x465.png": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "807a3968203b6c19fc33ac0594bbdb7dec58821458d8923f4c38b48fe8c62e3a",
+  "hash_since": "2026-12-02"
+ },
+ "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "4bbc35684adadca229dc4000d97a10628ae3c664a16d04462fdf894514f608d9",
+  "hash_since": "2026-12-02"
+ },
+ "https://creativecommons.org/licenses/by/4.0/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "ea9864abd844b5a61fedf172746095595e436c39406d84984d1d3af69c91f3c4",
+  "hash_since": "2026-12-02"
+ },
+ "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_8001/EXTRAS/BROWSE/MDIS_RTM_N01/2015_075/MDIS_RTM_N01_007481_8156732_1.PNG": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://darts.isas.jaxa.jp/planet/pdap/selene/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://darts.isas.jaxa.jp/planet/project/selene/hdtv/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "5894b1aaee9d604f8f11572652cdb3a9615559b4c81a0a15c60bd95df7c56e01",
+  "hash_since": "2026-12-02"
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-grs-5-gamma-ray-map-v1.0/browse/large/GRS_IMAP_U_071214_081216.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-lalt-5-topo-gt-sp-img-v2.0/browse/large/LALT_GT_SP_IMG.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-lmag-5-ma-map-option-v1.0/data/MA_MAPOP_001.img": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-lrs-5-sndr-ss-sar10-complex-v1.0/20080910/browse/large/LRS_SAR10KM_C_70N_086867E.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-mi-4-level3c5-v3.0/lon280/browse/large/MIA_3C5_03_03929S259E2809SC.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-pace-5-et-summary-v1.0/20081031/data/PACE_ET1_20081031_V001.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-rise-5-grav-map-v1.0/browse/large/SGM90d_map.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l-tc-3-w-level2b0-v1.0/20090610/browse/small/TC2W2B0_01_07536S868E0806.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://data.darts.isas.jaxa.jp/pub/pds3/sln-l_e-hdtv-2-edr-v1.0/browse/large/200906/sh_20090604T171500_wm8/sh_20090604T171500_wm8_1069_bl.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://exploration.esa.int/web/mars/-/48523-trace-gas-orbiter-instruments": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://eyes.nasa.gov/apps/solar-system/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://fonts.google.com/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/CesiumGS/obj2gltf/blob/main/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "ae508bda530243e7db07d9a875a97d2519d4bfd110127ff082b9365fe819da8a",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/Rolgim/Observatories/tree/v1.0": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/SolarExplorers": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/SolarExplorers/blob/main/CREDITS.md": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/SolarExplorers/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "372c6ca166a7406ef21c8abaa1b5aeff5103fe039262a7676634457feae3e679",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/Rolgim/rolgim.github.io/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "c302912529f22f8856800c8cafae4f8745967c7cec1be02f4e3c48a9e3bc7e2c",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/Rolgim/rolgim.github.io/tree/main/socle": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/dequelabs/axe-core/blob/develop/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "da11c1001c63b3647bbd91981193add0b6a0a8af5d7816ef3451574df2568c1a",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "189f6b1c97b9a8874bec0f99f4863510f27bbeb00000ba80fe83877e710df1b5",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/matplotlib/matplotlib/blob/main/LICENSE/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "7e14dd58b3662aba7984e34511783b10d300220915a166e99ca77a7471f7677f",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/microsoft/playwright/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "2d80879dc1ef219836c927788c1e0e6b4c523ee33b88513fc19618ed2a9fb542",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/mikedh/trimesh/blob/main/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "85c15030e43cb4759b5cd31b19e2c45060e0b2c91113b4ac99b25bde5bbf0124",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/mrdoob/three.js/blob/r128/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "3cd170621f542478151ffe2368b5b68e3e287a63314877c46c8224a3ab370c2c",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/nasa/NASA-3D-Resources": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/numpy/numpy/blob/main/LICENSE.txt": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "d99e72f2bab53ae4c4fd629b4e5b8f1e6b76240e4704012267f3a9c5783729f1",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/psf/requests/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "3085b6318ddf002e94a005530f17641d39936428b6d307c08e7727d7aede5d1c",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/py-pdf/pypdf/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "80cceb621a152309d37fea3dbb1c5eed3342cf1be8b8f35347dc1bfa1bf8c5b5",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/python-pillow/Pillow/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "45e96e02b6175fbf9a8857879e64302a1850cbd76ca55488030c48583435c852",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "2e36c00f7b221424499b7b863ce360c357382e65d8300c4e7b902b3781917a28",
+  "hash_since": "2026-12-02"
+ },
+ "https://hirise.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_088700_088799/ESP_088799_2535/ESP_088799_2535_MIRB.abrowse.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://hirise.lpl.arizona.edu/media/usage.php": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "21d1f8d0889b909a375da3728ee1fb39089ee2a4478a264a9f655a29525ec8e1",
+  "hash_since": "2026-12-02"
+ },
+ "https://images-assets.nasa.gov/image/PIA00957/PIA00957~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA03480/PIA03480~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA04253/PIA04253~orig.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA07872/PIA07872~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA09224/PIA09224~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA10183/PIA10183~orig.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA11404/PIA11404~orig.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA14908/PIA14908~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA19414/PIA19414~orig.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA19417/PIA19417~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA19418/PIA19418~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA20020/PIA20020~orig.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA20277/PIA20277~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA21626/PIA21626~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA21899/PIA21899~orig.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA21923/PIA21923~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA22329/PIA22329~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA22737/PIA22737~orig.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images-assets.nasa.gov/image/PIA26553/PIA26553~medium.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA00957": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA03480": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA04253": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA07872": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA09224": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA10183": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA11404": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA14908": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA19414": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA19417": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA19418": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA20020": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA20277": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA21626": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA21899": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA21923": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA22329": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA22737": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://images.nasa.gov/details/PIA26553": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://lroc.im-ldi.com/about/specs": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://mars.nasa.gov/files/mro/mro-arrival.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://messenger.jhuapl.edu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://naif.jpl.nasa.gov/pub/naif/EXOMARS2016/kernels/fk/em16_tgo_v24.tf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://naif.jpl.nasa.gov/pub/naif/pds/data/mgs-m-spice-6-v1.0/mgsp_1000/data/fk/mgs_v10.tf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1975-075A-01": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1996-062A-01": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1998-001A-01": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1998-001A-02": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1998-001A-03": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1975-075A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1996-062A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1998-001A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2005-029A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2009-031A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-046A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2016-017A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/planetary/clementine.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/planetary/cleminfo.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/planetary/factsheet/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://nssdc.gsfc.nasa.gov/planetary/magellan.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://ode.rsl.wustl.edu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://openfontlicense.org/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "66533e14831ad170cfff0c826b06f6ce967690f5963e1a048a24bd352a796469",
+  "hash_since": "2026-12-02"
+ },
+ "https://pds-geosciences.wustl.edu/geocopy/imaging/clem1-l-h-5-dim-hires-v1.0/cl_6019/q1/browse/g78nn029.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/geocopy/imaging/clem1-l-n-5-dim-nir-v1.0/cl_5078/browse/ratio/large/ni87s330.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/geocopy/imaging/clem1-l-u-5-dim-uvvis-v1.0/cl_4078/browse/ratio/large/ui87s330.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/grail/grail-l-lgrs-5-rdr-v1/grail_1001/rsdmap/jggrx_0900c_anom_l800.img": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/jplcopyright.html": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "160e9b42d73bad76d4ae56bcd4a2676f08ecdb98351a5439fe390572bf087852",
+  "hash_since": "2026-12-02"
+ },
+ "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/BROWSE/lola_rdr/lro_es_163/lolardr_260830012_edt.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/lro/lro-l-mrflro-4-cdr-v1/lromrf_0005/extras/quikview/mosaics/lsz_06899_3cp_phu_90n000_e_v1.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/browse/gdr_l2/2016/cylindrical/jpg/dgdr_jd_avg_cyl_20160926d_001_jpg.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/lunar/ch1-orb-l-mrffr-1-pdr-v1/ch1mrf_0xxx/extras/quikview/mosaics/fsb_xxxxx_3cp_pju_90s000_v1.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/lunar/clem1-l-lidar-3-topo-v1/cl_9xxx/data/r300_346.tab": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/lunar/lp-l-grs-3-rdr-v1/lp_2xxx/grs/1999_209_grs.dat": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/lunar/lp-l-grs-3-rdr-v1/lp_2xxx/ns/epitherm_neutron_low32sec.dat": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/lunar/lp-l-rss-5-gravity-v1/lp_1001/ascii/jbl070d1.dat": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mex/mex-m-hrsc-3-rdr-ext9-v4/mexhrs_4009/browse/r497/hr497_0000_s13.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mex/mex-m-omega-5-ddr-global-maps-v1/mexomg_2000/browse/albedo/albedo_r1080_equ_map.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mex/mex-m-vmc-2-edr-ext9-v1/mexvmc_l2_0009/browse/2025/202506/20250629_1401_1435/vmc_se_250629_140851_007.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mex/urn-nasa-pds-mex_marsis_optim/radargram_image/231xx/o_23171/o_23171_chapman_no-wind_b.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mgn/urn-nasa-pds-magellan_midr/browse/fmidr/fmidr_25s095_1_brw.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mgs/mgs-m-tes-5-timap-v1/mgst_9001/browse/dbmap2007.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/missions/magellan/index.htm": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mro/mro-m-crism-5-rdr-mptargeted-v1/mrocr_4001/browse/2012/2012_142/frt000251c0/frt000251c0_07_brcarj_mtr3.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mro/mro-m-rss-5-sdp-v1/mrors_1xxx/data/rsdmap/jgmro_120d_anom_095.img": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/mro/mro-m-sharad-4-rdr-v1/MROSH_1004/browse/rdr90xxx/rdr9031501/r_9031501_001_ss4_700_a_b.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-geosciences.wustl.edu/ody/ody-m-grs-4-cgs-v1/odgc1_xxxx/2003/20030630/cgs_20030630_22_24.dat": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-imaging.jpl.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-ppi.igpp.ucla.edu/citation_policy.jsp": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "01a9464a84353d3d2003cad8066b5aac0fa174ec23507be1f80f3f5bf02e4c75",
+  "hash_since": "2026-12-02"
+ },
+ "https://pds-ppi.igpp.ucla.edu/data/lp-er-derived//browse/L2_340.GIF": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-ppi.igpp.ucla.edu/data/lp-mag-derived//browse-lunarsurface/SOUTHPOLE_TOTAL.JPG": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-rings.seti.org/cassini/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds-rings.seti.org/pds4/bundles/cassini_iss/cassini_iss_cruise/document/iss-na-camera-description.txt": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds.lroc.im-ldi.com/data/LRO-L-LROC-5-RDR-V1.0/LROLRC_2001/EXTRAS/BROWSE/NAC_ROI/GRUITHSNLOF/NAC_ROI_GRUITHSNLOF_E364N3201.BROWSE.PNG": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds.nasa.gov/data/pds3/releases/backup/2015/201503.mess13coMro/messMDS_8001_MDIS_NAC_INST.cat": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds.nasa.gov/data/pds4/test-data/registry/odya_bundle/Document/PDS3_extras/CODE/m01_v28.tf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://pds.nasa.gov/datastandards/pds3/standards/sr/StdRef_20090227_v3.8.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetary.org/space-missions/kplo": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarydata.jpl.nasa.gov/img/data/m3/CH1M3_0003/EXTRAS/BROWSE/M3G20090816T045833_V01_QL_B046.JPG": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarydata.jpl.nasa.gov/img/data/mgs-m-moc-na_wa-2-sdp-l0-v1.0/mgsc_1578/extras/browse/s23007/s2300798.imq.jpg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5532/extras/browse/W07_091846_2020_XN_22N306W.IMG.jpeg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://planetarydata.jpl.nasa.gov/img/data/viking_orbiter/vo_2007/extras/browse/polar/se90s000.jpeg": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://rolgim.github.io/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://rolgim.github.io/#": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sci.esa.int/web/mars-express/31034-engineering": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sci.esa.int/web/venus-express/-/38947-orbit-insertion": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sci.esa.int/web/venus-express/-/47115-fact-sheet": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/cassini/spacecraft/cassini-orbiter/radio-detection-and-ranging/radar-technical-write-up": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/chandrayaan-1/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/mission/kaguya/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://science.nasa.gov/wp-content/uploads/2024/01/lro-fact-sheet-bdf26a.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://scifleet.esa.int/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "c5cd8daeafb00c5ba6d9fac8cbd3903fa90e134121352107ab49687950824d95",
+  "hash_since": "2026-12-02"
+ },
+ "https://spiftp.esac.esa.int/data/PSA/VEX-E-V-SPICE-6-V2.0/DATA/FK/VEX_V11.TF": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://ssd.jpl.nasa.gov/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "65f17d0d987125338e688eb23d78c9f33f4402d2c11ad02f75f8eca5318a153b",
+  "hash_since": "2026-12-02"
+ },
+ "https://ssd.jpl.nasa.gov/horizons/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://ssd.jpl.nasa.gov/horizons/app.html#/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mex-hrsc-rdrv4/items/HR497_0000_S13.IMG": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mex-marsis-radarch/items/o_23171_chapman_no-wind_f": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mex-omega-ddrgm/items/ALBEDO_R1080_EQU_MAP": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mex-vmc-edr/items/MEXVMC_2503120007": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mgs-tes-timap/items/GLOBAL_TI_DAY_2007": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mro-crism-mtrdr/items/frt000251c0_07_if165j_mtr3": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mro-ctx-edr/items/W07_091846_2020_XN_22N306W": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mro-hirise-rdrv11/items/ESP_088799_2535_RED": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mro-rss-rsdmap/items/JGMRO_120D_ANOM_095.IMG": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-mro-sharad-rdr/items/R_9031501_001_SS4_700_A": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-ody-grs-cgs/items/CGS_20030630_22_24": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-ody-themis-vgeo2/items/V86293003EQR": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mars-vo-visab-mdim/items/se90s000.img": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-mercury-messenger-mdis-nac-rtmnac/items/mdis_rtm_n01_007481_8156732_1": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-ch1-orb-m3-caliv3/items/M3G20090816T045833_V03_RDN": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-ch1-orb-mrffr-moscdr/items/fsb_xxxxx_3cp_pju_90s000_v1": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-clem-hires-mdim/items/G78NN029": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-clem-lidar-topo/items/r300_346": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-clem-nir-mdim/items/NI87S330": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-clem-uvvis-mdim/items/UI87S330": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-grail-lgrs-rsdmap/items/jggrx_0900c_anom_l800": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lp-er-datal2/items/er_340ev_199906": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lp-grs-rdr/items/1999_209_grs": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lp-mag-datal4/items/b_60-90s_tot": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lp-ns-rdr/items/epitherm_neutron_low32sec": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lp-rss-grajpl/items/jbl070d1_ascii": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lro-dlre-gdr-l2/items/dgdr_jd_avg_cyl_20160926d_001_img": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lro-lola-rdr4/items/lolardr_260830012_dat": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lro-lroc-bdrroi/items/bdr.nac_roi.gruithsnlof.nac_roi_gruithsnlof_e364n3201": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-lro-mrflro-moscdr/items/LSZ_06899_3CP_PHU_90N000_E_V1": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-grs-imap/items/GRS_IMAP_U_071214_081216": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-hdtv-hdtvedr/items/SH_20090604T171500_WM8_1069": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-lalt-topom/items/LALT_GT_SP_IMG": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-lmag-mamap/items/MA_MAPOP_001": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-lrs-sar10c/items/LRS_SAR10KM_C_70N_086867E": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-mi-mi3c/items/MIA_3C5_03_03929S259E2809SC": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-pace-etsum/items/PACE_ET1_20081031_V001": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-rsat-vrad-grav/items/SGM90D_MAP": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-moon-sln-tc-tcwl2b/items/TC2W2B0_01_07536S868E0806": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/collections/ode-venus-mgn-rdrs-fmidr/items/fmidr_25s095_1": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stac.stacplanet.pdssp.eu/search?collections=ode-mars-mgs-moc-na-wa-nasdp&ids=S23%2F00798": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://stacplanet.pdssp.eu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://static.mars.asu.edu/pds/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://static.mars.asu.edu/pds/ODTGEO_v2/browse/odtbws2_0078/v862xxbws2/V86293003EQR.png": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/North_polar_dunes_on_Mars_ESA19702704.png/1280px-North_polar_dunes_on_Mars_ESA19702704.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/LEND_Looks_for_Water_at_the_South_Pole.jpg/1280px-LEND_Looks_for_Water_at_the_South_Pole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lunar_Thorium_concentrations.jpg/1280px-Lunar_Thorium_concentrations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/7/74/GRAIL_MoonKAM_NASA_mission_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+  "checked": "2026-12-02",
+  "code": 429
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/b/b0/ShadowCam-Shackleton-Crater-768x465.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+  "checked": "2026-12-02",
+  "code": 429
+ },
+ "https://vims.univ-nantes.fr/": {
+  "checked": "2026-12-02",
+  "code": 403
+ },
+ "https://webarchive.library.unt.edu/eot2008/20081102145358/http://www.nasa.gov/pdf/168019main_MESSENGER_71504_PressKit.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://webarchive.library.unt.edu/web/20090922191046/http://lro.gsfc.nasa.gov/images/LRO_LCROSS_presskit.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.cosmos.esa.int/web/esdc/terms-and-conditions": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "14f3455d3d55a578fe558b275dca01f07eec3a2fbf6fcea62c751c3d37a31c32",
+  "hash_since": "2026-12-02"
+ },
+ "https://www.dlr.de/en/blog/archive/2014/simpler-usage-rights-as-of-today-mars-express-hrsc-images-licensed-under-creative-commons-licence": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "154ba7bfedbf6140994f462bbb38e3fa357957b4ab3826adaa85f61738d632fd",
+  "hash_since": "2026-12-02"
+ },
+ "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_Factsheet": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_orbiter_instruments": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/The_spacecraft": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express_factsheet": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.isas.jaxa.jp/en/researchers/data-policy/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "40eb36ce02e6d5ceef5c2370f8573826fac27d16c316e93b03ff6bb9baf6e161",
+  "hash_since": "2026-12-02"
+ },
+ "https://www.isro.gov.in/Chandrayaan-1_science.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.isro.gov.in/Chandrayaan_1.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.issdc.gov.in/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.jpl.nasa.gov/jpl-image-use-policy/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "210caf432f98dc03ab36eeba75ac44a702a7720589ccc10cb45c51e5182c9479",
+  "hash_since": "2026-12-02"
+ },
+ "https://www.jpl.nasa.gov/news/press_kits/cassini-arrival.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.jpl.nasa.gov/news/press_kits/cassini.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.jpl.nasa.gov/news/press_kits/cassiniEndofMission.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.jpl.nasa.gov/news/press_kits/mgsarriv.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.jpl.nasa.gov/news/press_kits/mro-launch.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.jpl.nasa.gov/news/press_kits/odysseyarrival.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.korea.net/NewsFocus/Sci-Tech/view?articleId=226643": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.lroc.asu.edu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.msss.com/mro/ctx/ctx_description.html": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nasa.gov/blogs/missions/2022/08/04/nasas-shadowcam-launches-aboard-korea-pathfinder-lunar-orbiter": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nasa.gov/nasa-brand-center/images-and-media/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "86aa67aeb833e24bd60789b227366e794ed3d9cb9d5d4fef4cde5a6f3c5af2b7",
+  "hash_since": "2026-12-02"
+ },
+ "https://www.nasa.gov/pdf/525164main_MercuryMOI_PK.pdf": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.selene.jaxa.jp/en/about/about_sat_e.htm": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.shadowcam.asu.edu/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.solarsystemscope.com/textures/": {
+  "checked": "2026-12-02",
+  "code": 202
+ },
+ "https://www.solarsystemscope.com/textures/download/2k_mars.jpg": {
+  "checked": "2026-12-02",
+  "code": 202
+ },
+ "https://www.solarsystemscope.com/textures/download/2k_mercury.jpg": {
+  "checked": "2026-12-02",
+  "code": 202
+ },
+ "https://www.solarsystemscope.com/textures/download/2k_moon.jpg": {
+  "checked": "2026-12-02",
+  "code": 202
+ },
+ "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg": {
+  "checked": "2026-12-02",
+  "code": 202
+ },
+ "https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg": {
+  "checked": "2026-12-02",
+  "code": 202
+ },
+ "https://www.solarsystemscope.com/textures/download/2k_venus_surface.jpg": {
+  "checked": "2026-12-02",
+  "code": 202
+ },
+ "https://www.uahirise.org/": {
+  "checked": "2026-12-02",
+  "code": 200
+ }
+}
