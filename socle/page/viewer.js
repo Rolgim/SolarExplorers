@@ -2,12 +2,12 @@
    VUE 3D — maquette d'une sonde : rotation, zoom, pièces cliquables, vue éclatée.
    Version allégée de la vue d'Observatories v1.0 (src/app.js là-bas) : même lecture des maquettes quantifiées
    (positions converties en flottants pour le lancer de rayon), mêmes règles de surlignage.
-   Viewer.open(stageEl, mission, { onPick(key|null), onState(text) }) ; Viewer.select(key) ; Viewer.explode(0..1).
+   Viewer.open(stageEl, mission, { onPick(key|null), onState(text) }) ; Viewer.select(key) ; Viewer.explode(0..1) ; Viewer.parts([clés] | null) : pièces affichées.
 ================================================================= */
 var Viewer = (function(){
 'use strict';
 var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var renderer = null, scene, camera, key, fill, hemi, loader, M = null, host = null, opts = {}, raf = 0, sel = null, hov = null, spin = !REDUCED, ex = 0;
+var renderer = null, scene, camera, key, fill, hemi, loader, M = null, host = null, opts = {}, raf = 0, sel = null, hov = null, spin = !REDUCED, ex = 0, vis = null;
 var C = { az:0.5, el:0.25, dist:20 };
 var models = {}, globe = null, globeFor = null, ring = null;
 /* corps survolé et orbite (schéma de principe) : le corps est au centre de la scène, la sonde tourne autour de lui sur une orbite circulaire,
@@ -69,7 +69,7 @@ function pick(e){
   if (!M) return null;
   var r = renderer.domElement.getBoundingClientRect(), v = new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   var rc = new THREE.Raycaster(); rc.setFromCamera(v, camera);
-  var hit = rc.intersectObjects(M.meshes, false)[0];
+  var hit = rc.intersectObjects(M.meshes.filter(function(o){ return o.visible; }), false)[0];
   return hit ? hit.object.userData.part || null : null;
 }
 function prepare(t, gltf){
@@ -154,14 +154,14 @@ function open(el, t, o){
   if (!init()){ if (opts.onState) opts.onState('nogl'); return; }
   el.insertBefore(renderer.domElement, el.firstChild); resize();
   if (!raf) { window.addEventListener('resize', resize); frame(); }
-  sel = null; hov = null; ex = 0;
+  sel = null; hov = null; ex = 0; vis = null;
   if (M && carrier) carrier.remove(M.root);
   var show = function(R){ M = R; if (!carrier){ carrier = new THREE.Group(); scene.add(carrier); } carrier.add(M.root); C.az = t.view.az; C.el = t.view.el; C.dist = M.radius * 2 * t.view.dist;
     var hasBody = setBody(t, M.radius); O.last = 0;
     /* Soleil : direction fixe dans l'espace, surtout hors du plan de l'orbite pour que la sonde reste éclairée (schéma de principe) */
     if (hasBody){ var i = O.inc * Math.PI / 180; sunDir = new THREE.Vector3(0.55, 0, 0).add(new THREE.Vector3(0, -Math.cos(i), Math.sin(i)).multiplyScalar(0.8)).add(new THREE.Vector3(0, 0.25, 0)).normalize(); key.position.copy(sunDir).multiplyScalar(O.rb * 4); fill.position.copy(sunDir).multiplyScalar(-O.rb * 4); }
     else { key.position.fromArray(t.sun).applyQuaternion(M.q).multiplyScalar(M.radius * 4); fill.position.set(-0.6, -0.2, -0.5); }
-    highlight();
+    highlight(); applyVis();
     camera.near = M.radius * 0.02; camera.far = (hasBody ? O.rb * 20 : M.radius * 200); camera.updateProjectionMatrix();
     if (opts.onState) opts.onState('ready', hasBody); };
   if (models[t.id]) return show(models[t.id]);
@@ -173,7 +173,10 @@ function open(el, t, o){
     .catch(function(){ if (opts.onState) opts.onState('error'); });
 }
 function select(k){ sel = k || null; highlight(); }
-return { open:open, select:select, explode:function(v){ ex = v; }, spin:function(v){ spin = v && !REDUCED; },
+/* pièces affichées : liste de clés (les autres sont cachées, les maillages sans pièce restent), null pour tout montrer ;
+   sert aux stations montrées module par module selon la date (site des vols habités) */
+function applyVis(){ if (M) M.meshes.forEach(function(o){ o.visible = !vis || !o.userData.part || vis.indexOf(o.userData.part) >= 0; }); }
+return { open:open, select:select, parts:function(keys){ vis = keys || null; applyVis(); }, explode:function(v){ ex = v; }, spin:function(v){ spin = v && !REDUCED; },
   reset:function(t){ if (M){ C.az = t.view.az; C.el = t.view.el; C.dist = M.radius * 2 * t.view.dist; V2.az = 0.4; V2.el = 0.35; V2.dist = 5; } },
   view:function(v){ if (v) O.view = v; return O.view; }, run:function(v){ if (v != null){ O.run = !!v; spin = !!v && !REDUCED; } return O.run; },
   hasOrbit:function(){ return O.on; }, available:ok };

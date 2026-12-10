@@ -41,5 +41,19 @@
     "missionpage.js",
     "socle:launchlinks.js",
     "app.js"
-  ]
+  ],
+  "timeline": {
+    "kind": [
+      "sondes planétaires",
+      "planetary probes"
+    ],
+    "js": [
+      "socle:lang.js",
+      "@registry",
+      "en/missions.js",
+      "en/ui.js",
+      "socle:i18n.js",
+      "timeline.js"
+    ]
+  }
 }

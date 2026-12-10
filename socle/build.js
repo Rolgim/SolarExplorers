@@ -5,7 +5,8 @@
                               page sans <html>/<head>, maquettes encodées en base64)
    Dans les listes css et js de site.json : « socle:x » = socle/page/x ; « @data » = données réelles légères (data/*.json) ;
    « @registry » = le registre des maquettes (champ registry) ; tout autre nom = src/<nom>.
-   Les jetons {{clé}} des fichiers du socle sont remplacés par la valeur de site.json (langKey, mark, mark3d). */
+   Les jetons {{clé}} des fichiers du socle sont remplacés par la valeur de site.json (langKey, mark, mark3d).
+   Si site.json a une clé « timeline », écrit aussi data/timeline.json (frise commune, socle/data/timeline.js). */
 const fs = require('fs'), path = require('path');
 module.exports = function build(ROOT, argv) {
   argv = argv || process.argv.slice(2);
@@ -13,6 +14,8 @@ module.exports = function build(ROOT, argv) {
   const tok = s => s.replace(/\{\{(\w+)\}\}/g, (m, k) => { if (S[k] == null) throw new Error('site.json : clé « ' + k + ' » manquante'); return S[k]; });
   const r = f => f.startsWith('socle:') ? tok(fs.readFileSync(path.join(__dirname, 'page', f.slice(6)), 'utf8')) : fs.readFileSync(path.join(ROOT, 'src', f), 'utf8');
   const artifact = argv[0] === 'artifact';
+  /* frise commune : data/timeline.json, lu par la page d'accueil (non intégré à la page du site) */
+  if (S.timeline) require('./data/timeline.js')(ROOT);
 
   /* registre : seules les entrées qui ont une maquette (champ file:'models/<id>.') en demandent une */
   const REG = r(S.registry.file);
@@ -31,7 +34,7 @@ module.exports = function build(ROOT, argv) {
   /* données réelles légères (data/*.json) intégrées à la page : un artifact ne charge rien d'un autre site ; les images restent dans data/ */
   const DD = path.join(ROOT, 'data'), files = {};
   if (S.js.includes('@data'))
-    for (const f of fs.readdirSync(DD).filter(f => f.endsWith('.json')).sort()) files[f.replace(/\.json$/, '')] = JSON.parse(fs.readFileSync(path.join(DD, f), 'utf8'));
+    for (const f of fs.readdirSync(DD).filter(f => f.endsWith('.json') && f !== 'timeline.json').sort()) files[f.replace(/\.json$/, '')] = JSON.parse(fs.readFileSync(path.join(DD, f), 'utf8'));
   const part = f => f === '@data' ? 'var DATA_FILES = ' + JSON.stringify(files) + ';' : f === '@registry' ? reg : r(f);
   const scripts = S.scripts.map(u => '<script src="' + u + '"></script>\n').join('') +
     '<script>\n' + S.js.map(part).join('\n') + '\n</script>\n';
