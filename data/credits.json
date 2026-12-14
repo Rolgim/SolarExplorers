@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "items": [
   {
    "kind": "image Commons",
@@ -85,7 +85,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -128,7 +128,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -261,7 +261,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -604,7 +604,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -617,7 +617,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -645,7 +645,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -673,7 +673,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -701,7 +701,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -774,7 +774,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -802,7 +802,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -1100,7 +1100,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
@@ -1191,9 +1191,27 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
+  },
+  {
+   "kind": "aperçu d'archive",
+   "file": "data/timeline.jpg",
+   "title": {
+    "fr": "Explorateurs du Système solaire",
+    "en": "Solar System Explorers"
+   },
+   "instrument": null,
+   "source": null,
+   "page": null,
+   "archive": null,
+   "license": "inconnue",
+   "license_url": null,
+   "credit": null,
+   "fetched": null,
+   "transform": "enregistré en JPEG",
+   "status": "à confirmer"
   },
   {
    "kind": "trajectoire",
@@ -1204,7 +1222,7 @@
    "license": "Données publiques du JPL (NASA), sans restriction d'usage",
    "license_url": "https://ssd.jpl.nasa.gov/",
    "credit": "NASA/JPL-Caltech, JPL Horizons",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-14",
    "transform": "positions échantillonnées, réduites en coordonnées écliptiques",
    "status": "ok"
   },
