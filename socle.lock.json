@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/Rolgim/rolgim.github.io",
   "path": "socle",
-  "commit": "0ea6f54c716ac9f074ebdb7fca73ac0f71c52d8c",
+  "commit": "a6ac18ca3d8d3485ffd08743a67389ef6519d639",
   "files": {
     "README.md": "ae2ac22227f94c92a72a4b46a3df48a75ba46c7d8190cfb66dfa2c8e575ccba5",
     "build.js": "b3e226ddef355023a444e0f1eff04091ff3ddf13465ed76faf331005bdcb53bd",
@@ -30,7 +30,7 @@
     "page/missionkit.js": "79f98893916ec1f77d66e5c99fbd264b0a78b05c4e7c6edabca8be145e6948ed",
     "page/optics.js": "8a84253b6440a2dfb11aff1591d39ee9dddf8d825bd0a01acfd0216a65335ac7",
     "page/style.css": "cd4ea200b6c36479efa7961f36be2b2b81c166410a7dfeea5878229806bf0e27",
-    "page/viewer.js": "0bfb6eb3dd17a0a792e6a07c8c59e315b761a429012ed89166501434535cc0fc",
+    "page/viewer.js": "b835b38ffb22c53f22a28683f5969e807b7b3b9b8ed1aaa70dac94b057f7f8e3",
     "sync.js": "4fdae6cb24a3684270251478293e8bdfdaf462b4a9d8deda90b69a955e6e6b0c",
     "tools/a11y.js": "9c1e4525c00895ff175ca5e400e7184b82837c28971429f4e74df76d8a1903f2",
     "tools/i18n-scan.js": "5ea6915407f8023978d03bdebe84868aa56f996a5b579a246d223e913f59d2eb",
